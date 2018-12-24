@@ -1,6 +1,6 @@
-## ASP.NET Core
 
-### Global Exception Handling
+
+## Global Exception Handling
 
 Add `PioneerLogsConfiguration` object to your `appsettings.json` file.
 
@@ -15,7 +15,7 @@ Add `PioneerLogsConfiguration` object to your `appsettings.json` file.
 }
 ```
 
-### Add Service
+## Add Service
 
 Add Pioneer Logs service in your `Startup.cs` file.
 
@@ -31,7 +31,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-### Add Middleware
+## Add Middleware
 
 #### Default
 
