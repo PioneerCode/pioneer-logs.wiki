@@ -1,0 +1,3 @@
+# Pioneer Logs
+
+[Pioneer Logs](https://github.com/PioneerCode/pioneer-logs) is a an opinionated abstraction over [Serilog](https://github.com/serilog/serilog) that provides an out of the box solution for error, usage, performance, and diagnostic logging. Platform and Framework specific implementation is managed through a concept known as "Tubs", a predefined set of abstractions that you configure and plug into your application.  
