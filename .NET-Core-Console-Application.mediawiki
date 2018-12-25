@@ -1,0 +1,61 @@
+## Configuration
+
+Add a `appsettings.json` file to your project. 
+```json
+{
+  "PioneerLogsConfiguration": {
+    "ApplicationName": "Pioneer Logs",
+    "ApplicationLayer": "Samples.AspNetCore",
+    "WriteDiagnostics": true,
+    "WriteToConsole":  true
+  }
+}
+```
+
+## Global Exception Handler
+
+Register the Tub to setup up global exception handling.
+```csharp
+private static void Main(string[] args)
+{
+    _config = PioneerLogsTub.RegisterLogger();
+    ....
+}
+```
+
+## Performance
+
+```csharp
+private static void PerformanceTest()
+{
+    PioneerLogsTub.StartPerformanceTracker();
+    System.Threading.Thread.Sleep(1000);
+    PioneerLogsTub.StopPerformanceTracker();
+}
+```
+
+## Usage
+
+```csharp
+private static void LogTest()
+{
+    PioneerLogsTub.LogUsage("RunUsageLoggingTask");
+}
+```
+
+## Usage
+
+```csharp
+private static void LogDiagnostic()
+{
+    PioneerLogsTub.LogDiagnostic("Some Random Message.");
+}
+```
+
+## Log To Console
+
+```csharp
+    ...
+    PioneerLogsTub.LogError("Oh NO!!!");
+    ...
+```
