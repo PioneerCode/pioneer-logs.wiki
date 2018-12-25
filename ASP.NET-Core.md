@@ -1,5 +1,3 @@
-
-
 ## Global Exception Handling
 
 Add `PioneerLogsConfiguration` object to your `appsettings.json` file.
@@ -15,8 +13,6 @@ Add `PioneerLogsConfiguration` object to your `appsettings.json` file.
 }
 ```
 
-## Add Service
-
 Add Pioneer Logs service in your `Startup.cs` file.
 
 ```csharp
@@ -31,9 +27,9 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-## Add Middleware
+Add Pioneer Logs middleware
 
-#### Default
+##### Default
 
 With this setup, your logs will use the [File](https://github.com/serilog/serilog-sinks-file) Serilog Sink.
  
@@ -47,7 +43,7 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env)
 
 ```
 
-#### Configure Sinks
+#### Override default loggers
 
 You can override all log writer Sinks, by providing a configuration option to the Middleware. 
 A list of Sinks and how to configure them is available at [Serilog Sinks](https://github.com/serilog/serilog/wiki/Provided-Sinks).
@@ -75,7 +71,7 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env)
 
 ```
 
-### Add-Hoc Usage Tracking
+## Usage Tracking
 
 You can supply a `PioneerLogsTrackUsage` attribute to any of your methods that you would like to track usage on.
 
@@ -89,8 +85,7 @@ public ActionResult<IEnumerable<string>> Get()
 }
 ```
 
-
-### Global Performance tracking
+## Global Performance tracking
 
 You can apply a the `PioneerLogsPerformanceFilter` filter global to track performance.
 
