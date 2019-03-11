@@ -7,7 +7,23 @@ Add `PioneerLogsConfiguration` object to your `appsettings.json` file.
   ...
   "PioneerLogsConfiguration": {
     "ApplicationName": "Pioneer Logs",
-    "ApplicationLayer": "Pioneer.Logs.Samples.AspNetCore"
+    "ApplicationLayer": "Pioneer.Logs.Samples.AspNetCore",
+    "Errors": {
+      "WriteToFile": false,
+      "WriteToConsole": true
+    },
+    "Usage": {
+      "WriteToFile": false,
+      "WriteToConsole": true
+    },
+    "Performance": {
+      "WriteToFile": false,
+      "WriteToConsole": true
+    },
+    "Diagnostics": {
+      "WriteToFile": true,
+      "WriteToConsole": true
+    }
   }
   ...
 }
@@ -26,6 +42,15 @@ public void ConfigureServices(IServiceCollection services)
     ...
 }
 ```
+
+## forceWriteToFile
+
+Default `write` targets are demonstrated above. You can override both `console` and file globally, per log category. If you need to overwrite on a *log" to *log" context, you can provide the `forceWriteToFile` flag to any category. 
+
+```csharp
+PioneerLogsTub.LogError("Oh NO!!!", forceWriteToFile = true);
+```
+
 
 Add Pioneer Logs middleware
 
