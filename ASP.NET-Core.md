@@ -48,7 +48,7 @@ public void ConfigureServices(IServiceCollection services)
 Default `write` targets are demonstrated above. You can override both `console` and file globally, per log category. If you need to overwrite on a **log** to **log** context, you can provide the `forceWriteToFile` flag to any category. 
 
 ```csharp
-PioneerLogsTub.LogError("Oh NO!!!", forceWriteToFile = true);
+PioneerLogsTub.LogError("Oh NO!!!", forceWriteToFile: true);
 ```
 
 
