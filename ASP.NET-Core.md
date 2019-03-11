@@ -52,7 +52,7 @@ PioneerLogsTub.LogError("Oh NO!!!", forceWriteToFile = true);
 ```
 
 
-Add Pioneer Logs middleware
+## Add Pioneer Logs middleware
 
 ##### Default
 
