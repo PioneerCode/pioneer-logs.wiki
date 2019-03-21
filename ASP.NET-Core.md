@@ -124,3 +124,12 @@ public void ConfigureServices(IServiceCollection services)
     ...
 }
 ```
+
+## Manual Logging
+
+```csharp
+public static void LogUsage(string message, HttpContext context = null, Dictionary<string, object> additionalInfo = null, bool forceWriteToFile = false);
+public static void LogDiagnostic(string message,HttpContext context = null, Dictionary<string, object> additionalInfo = null, bool forceWriteToFile = false);
+public static void LogError(Exception ex, HttpContext context = null, bool forceWriteToFile = false);
+public static void LogError(string message, HttpContext context = null, bool forceWriteToFile = false);
+```
